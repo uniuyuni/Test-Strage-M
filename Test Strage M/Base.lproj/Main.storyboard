@@ -369,7 +369,6 @@
                         <outlet property="deleteButton" destination="Jr4-2q-p5k" id="3DI-hi-F6s"/>
                         <outlet property="dontDeleteFilesCheck" destination="vKw-Sk-N17" id="yMG-cc-M1P"/>
                         <outlet property="indicator" destination="Aum-Qa-HsZ" id="Dx5-vq-6eD"/>
-                        <outlet property="logText" destination="a7F-MK-QHa" id="buA-C2-wso"/>
                         <outlet property="logView" destination="a7F-MK-QHa" id="VnU-fB-jZP"/>
                         <outlet property="refreshButton" destination="pPa-Cs-FJb" id="fhL-ad-8QA"/>
                         <outlet property="stateText" destination="utS-R3-AnF" id="bNP-Mj-uuD"/>
